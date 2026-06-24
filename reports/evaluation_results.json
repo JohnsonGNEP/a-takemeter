@@ -1,0 +1,134 @@
+{
+  "model": "distilbert-base-uncased",
+  "labels": [
+    "analysis",
+    "hot_take",
+    "reaction"
+  ],
+  "hyperparameters": {
+    "epochs": 8.0,
+    "learning_rate": 2e-05,
+    "batch_size": 16,
+    "seed": 42,
+    "selection_metric": "validation macro_f1"
+  },
+  "split_sizes": {
+    "train": 147,
+    "validation": 31,
+    "test": 32
+  },
+  "classification_report": {
+    "analysis": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1-score": 0.8888888888888888,
+      "support": 10.0
+    },
+    "hot_take": {
+      "precision": 0.7142857142857143,
+      "recall": 0.9090909090909091,
+      "f1-score": 0.8,
+      "support": 11.0
+    },
+    "reaction": {
+      "precision": 0.9,
+      "recall": 0.8181818181818182,
+      "f1-score": 0.8571428571428571,
+      "support": 11.0
+    },
+    "accuracy": 0.84375,
+    "macro avg": {
+      "precision": 0.8714285714285714,
+      "recall": 0.8424242424242424,
+      "f1-score": 0.8486772486772486,
+      "support": 32.0
+    },
+    "weighted avg": {
+      "precision": 0.8674107142857144,
+      "recall": 0.84375,
+      "f1-score": 0.847420634920635,
+      "support": 32.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      8,
+      2,
+      0
+    ],
+    [
+      0,
+      10,
+      1
+    ],
+    [
+      0,
+      2,
+      9
+    ]
+  ],
+  "wrong_examples": [
+    {
+      "text": ">If you want to say his endurance is good for a 300 lb 7 footer, then fine I guess, but people don't do that. That's exactly what people would do.",
+      "true_label": "analysis",
+      "predicted_label": "hot_take",
+      "confidence": 0.6155620217323303
+    },
+    {
+      "text": "Are you gonna say the Celtics, contract didn't work out when they move pieces this summer?",
+      "true_label": "hot_take",
+      "predicted_label": "reaction",
+      "confidence": 0.44340771436691284
+    },
+    {
+      "text": "They just lost in game 7 to the favorite to win. And had two players playing injured.",
+      "true_label": "reaction",
+      "predicted_label": "hot_take",
+      "confidence": 0.44365841150283813
+    },
+    {
+      "text": "He might not have gone as hard in Game 4 if we were up 3-0.",
+      "true_label": "analysis",
+      "predicted_label": "hot_take",
+      "confidence": 0.45257192850112915
+    },
+    {
+      "text": "Only if they sacrifice half their paycheck.",
+      "true_label": "reaction",
+      "predicted_label": "hot_take",
+      "confidence": 0.44141271710395813
+    }
+  ],
+  "sample_predictions": [
+    {
+      "text": "The issue is you're not getting younger or healthier with the core you have\u2026and that core isn't getting it done.",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take",
+      "confidence": 0.5805044770240784
+    },
+    {
+      "text": "> \"Gorilla\" Patrick Ewing I'm sorry, what?",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "confidence": 0.4370977580547333
+    },
+    {
+      "text": "2016 and 2018 not quite back to back but yea",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "confidence": 0.46696439385414124
+    },
+    {
+      "text": "The \"it means more for Liverpool\" and \"I'm a local lad living my dream\" set the fans expectations really high. Then shushing the home crowd while doing the yapping hand gesture, pointing to badge over and over, knowing all along he was gonna bail. Ohh and don't forget that he moved around at halfspeed all season to make sure he didn't get hurt. Madrid is going to tear him apart.",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "confidence": 0.5394529700279236
+    },
+    {
+      "text": "The cavs got smoked the Celtics disintegrated from within",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "confidence": 0.4680534899234772
+    }
+  ]
+}

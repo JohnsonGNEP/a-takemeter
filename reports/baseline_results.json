@@ -1,0 +1,220 @@
+{
+  "model": "llama-3.3-70b-versatile",
+  "prompt": "You are classifying r/nba comments by discourse quality.\n\nReturn exactly one label name and nothing else.\n\nLabels:\nanalysis - The comment makes a structured basketball argument using evidence, causal reasoning, stats, tactical detail, or concrete comparison.\nhot_take - The comment makes a bold or confident basketball opinion with little supporting evidence.\nreaction - The comment is mainly an immediate emotional response, joke, meme, agreement, disagreement, or low-context remark.\n\nComment:\n{text}\n",
+  "test_rows": 32,
+  "parseable_rows": 32,
+  "unparseable_rows": 0,
+  "accuracy": 0.625,
+  "classification_report": {
+    "analysis": {
+      "precision": 0.6363636363636364,
+      "recall": 0.7,
+      "f1-score": 0.6666666666666666,
+      "support": 10.0
+    },
+    "hot_take": {
+      "precision": 0.75,
+      "recall": 0.2727272727272727,
+      "f1-score": 0.4,
+      "support": 11.0
+    },
+    "reaction": {
+      "precision": 0.5882352941176471,
+      "recall": 0.9090909090909091,
+      "f1-score": 0.7142857142857143,
+      "support": 11.0
+    },
+    "accuracy": 0.625,
+    "macro avg": {
+      "precision": 0.6581996434937611,
+      "recall": 0.6272727272727273,
+      "f1-score": 0.5936507936507937,
+      "support": 32.0
+    },
+    "weighted avg": {
+      "precision": 0.6588820187165776,
+      "recall": 0.625,
+      "f1-score": 0.5913690476190476,
+      "support": 32.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      7,
+      1,
+      2
+    ],
+    [
+      3,
+      3,
+      5
+    ],
+    [
+      1,
+      0,
+      10
+    ]
+  ],
+  "predictions": [
+    {
+      "text": "The issue is you're not getting younger or healthier with the core you have\u2026and that core isn't getting it done.",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take"
+    },
+    {
+      "text": "> \"Gorilla\" Patrick Ewing I'm sorry, what?",
+      "true_label": "reaction",
+      "predicted_label": "reaction"
+    },
+    {
+      "text": "2016 and 2018 not quite back to back but yea",
+      "true_label": "reaction",
+      "predicted_label": "reaction"
+    },
+    {
+      "text": "The \"it means more for Liverpool\" and \"I'm a local lad living my dream\" set the fans expectations really high. Then shushing the home crowd while doing the yapping hand gesture, pointing to badge over and over, knowing all along he was gonna bail. Ohh and don't forget that he moved around at halfspeed all season to make sure he didn't get hurt. Madrid is going to tear him apart.",
+      "true_label": "analysis",
+      "predicted_label": "reaction"
+    },
+    {
+      "text": "The cavs got smoked the Celtics disintegrated from within",
+      "true_label": "reaction",
+      "predicted_label": "reaction"
+    },
+    {
+      "text": "Not taking away from what you said but you just described OKC too",
+      "true_label": "hot_take",
+      "predicted_label": "reaction"
+    },
+    {
+      "text": ">If you want to say his endurance is good for a 300 lb 7 footer, then fine I guess, but people don't do that. That's exactly what people would do.",
+      "true_label": "analysis",
+      "predicted_label": "analysis"
+    },
+    {
+      "text": "Only thing I agree with is adding an extra day if the location is being changed.",
+      "true_label": "hot_take",
+      "predicted_label": "reaction"
+    },
+    {
+      "text": "I mean he shot 39% this year from 3 and 38% the year before that. I'd say that's a good shooter",
+      "true_label": "hot_take",
+      "predicted_label": "analysis"
+    },
+    {
+      "text": "Are you gonna say the Celtics, contract didn't work out when they move pieces this summer?",
+      "true_label": "hot_take",
+      "predicted_label": "reaction"
+    },
+    {
+      "text": "Wings play the shooting guard position all the time. Caruso plays anywhere from the 2 to the 4 consistently across his career, hell he had Joker as his primary assignment literally yesterday.",
+      "true_label": "analysis",
+      "predicted_label": "analysis"
+    },
+    {
+      "text": "I love this. Make it an EX meter of sorts. 3pt fgs are a time-banked opportunity.",
+      "true_label": "hot_take",
+      "predicted_label": "analysis"
+    },
+    {
+      "text": "Sorry... isn't SGA all up inside AG's space?",
+      "true_label": "reaction",
+      "predicted_label": "reaction"
+    },
+    {
+      "text": "Seriously are you on something or an actual 9-year old?",
+      "true_label": "reaction",
+      "predicted_label": "reaction"
+    },
+    {
+      "text": "Idk we saw him own Jokic yesterday, so maybe Caruso is the best Jokic stopper?",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take"
+    },
+    {
+      "text": "They just lost in game 7 to the favorite to win. And had two players playing injured.",
+      "true_label": "reaction",
+      "predicted_label": "reaction"
+    },
+    {
+      "text": "'everything' like what? SGA beat him in all advanced stats for the series, shot better, turned it over less, as many assists, worlds better defense. All jokic did better was rebounding because he's a lot taller",
+      "true_label": "analysis",
+      "predicted_label": "analysis"
+    },
+    {
+      "text": "He might not have gone as hard in Game 4 if we were up 3-0.",
+      "true_label": "analysis",
+      "predicted_label": "reaction"
+    },
+    {
+      "text": "Naz is going to want way more than $15M, and rightfully so. I'm anticipating 5/$140M or thereabouts. Randle will probably be in the vicinity of his option year on a longer deal for more guaranteed money. If those assumptions are true, the Wolves are a couple of million over the second apron without re-signing NAW. So I think he's gone, and probably gets a big chunk of the non-taxpayer MLE in free agency. If Conley becomes unplayable by the trade deadline, they could trade him while cutting money and get under the second apron (like what Bucks did with Middleton). There's no urgency to waive/stretch him in the offseason.",
+      "true_label": "analysis",
+      "predicted_label": "analysis"
+    },
+    {
+      "text": "Come to r/nba for the hottest dumbest takes. You don't ever trade a once in a 50 year player unless they ask you to. 1. 32M under the 1st apron assuming Bobby and Pat opt in. 2. Dame is an expiring contract after next season assuming he takes his PO. Easily tradeable as an expiring to teams looking to ditch the aprons. 3. The only year we could end up without a 1st round pick after this year is 2027. The rest are swaps. 4. 31 and 32 1sts are/will be valuable trade pieces. 5. Played pretty well against the Pacers with Giannis + vet mins and young guys. East is easily winnable with just a tiny bit of talent around him and staying healthy.",
+      "true_label": "analysis",
+      "predicted_label": "hot_take"
+    },
+    {
+      "text": "Towns has always struggled with forwards defending him",
+      "true_label": "reaction",
+      "predicted_label": "analysis"
+    },
+    {
+      "text": "\"Oh my god \ud83d\udc85 they're looking at me\"",
+      "true_label": "reaction",
+      "predicted_label": "reaction"
+    },
+    {
+      "text": "I mean\u2026 were Jokic defending Caruso the way Caruso was defending Jokic, he would have picked up 6 fouls by halftime. Just because a guy is smaller doesn't mean he should be able to smack the shit out of a bigger guy all game long. Also Jokic was backing him down a bunch back in game 2 but got called for 5 offensive fouls in that game. 1-2 of them were on illegal screens, but at least a few of them were him backing down a smaller guy in the post. I'm not suggesting it's the reason we lost. But I refuse to believe Alex fucking Caruso is the only guy who can lock Jokic up",
+      "true_label": "analysis",
+      "predicted_label": "analysis"
+    },
+    {
+      "text": "The man likes his horses more than people.",
+      "true_label": "reaction",
+      "predicted_label": "reaction"
+    },
+    {
+      "text": "Tim Connelly built the championship roster. Calvin Booth systematically dismembered it and replaced it with a roster that looks like a rebuilding team outside of the starting 5",
+      "true_label": "hot_take",
+      "predicted_label": "analysis"
+    },
+    {
+      "text": "Within the players association every voice counts as equal so the stars quite literally dont matter",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take"
+    },
+    {
+      "text": "Im very disappointed there was no fuck trae young chant going.",
+      "true_label": "hot_take",
+      "predicted_label": "reaction"
+    },
+    {
+      "text": "Osama Bin Laden's final plan coming to fruition.",
+      "true_label": "reaction",
+      "predicted_label": "reaction"
+    },
+    {
+      "text": "People really do overlook the pacers on this front. They may lack some huge names, but when the bench comes out performing just about as well as and sometimes better than the starters\u2026.that can gas a good team quick",
+      "true_label": "analysis",
+      "predicted_label": "analysis"
+    },
+    {
+      "text": "Y'all will be moved to the east when Seattle and Las Vegas are added.",
+      "true_label": "hot_take",
+      "predicted_label": "reaction"
+    },
+    {
+      "text": "I think a lot of the issues is that teams aren't developing enough depth and sticking to them. If you don't play 6-10 in tight situations, they are never going to get comfortable enough to play during the postseason. It's really a consequence of teams not developing their depth enough and putting themselves in that situation. It's also hard to argue against teams playing their best players as much as they can during the most important games of the season. They are effectively borrowing from the future at that point and hoping they don't run out of credit.",
+      "true_label": "analysis",
+      "predicted_label": "analysis"
+    },
+    {
+      "text": "Only if they sacrifice half their paycheck.",
+      "true_label": "reaction",
+      "predicted_label": "reaction"
+    }
+  ]
+}

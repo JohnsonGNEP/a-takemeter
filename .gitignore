@@ -1,0 +1,14 @@
+﻿.venv/
+__pycache__/
+*.pyc
+models/takemeter-distilbert/
+data/raw_comments.json
+.streamlit/secrets.toml
+.env
+
+
+.matplotlib/
+.cache/
+reports/streamlit.log
+reports/streamlit.err.log
+.pytest_cache/
